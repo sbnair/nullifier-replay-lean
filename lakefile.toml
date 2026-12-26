@@ -1,0 +1,6 @@
+name = "nullifier-replay-lean"
+version = "0.1.0"
+defaultTargets = ["NullifierReplay"]
+
+[[lean_lib]]
+name = "NullifierReplay"
